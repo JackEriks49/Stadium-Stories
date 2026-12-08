@@ -1,4 +1,5 @@
-* {margin: 0;
+*{
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Times new roman' 'Arial', 'sans-serif';
@@ -10,8 +11,19 @@ body {
 
 }
 
+/* Logotyp och webbplatsnamn */
+.Namn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.Namn img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
 
-
+/* Navigeringmeny */
 .navbar  {
     
     background-color: #23364D;
@@ -27,7 +39,7 @@ body {
     color: #FFFFFF;
     text-decoration: none;
     margin: 0;
-    font-size: 24px;
+    font-size: 40px;
 }
 
 .navbar ul {
@@ -36,15 +48,39 @@ body {
     align-items: center;
 
     list-style: none;
-    margin: 0;
+    margin-left: auto;
+    margin-right: 25px;
     padding: 0;
 }
 .navbar a {
     color: #FFFFFF;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 24px;
 }
 
+/* Logga in knapp */
+.login-button {
+    display: flex;
+    align-items: center;
+    gap : 8px;
+    background-color: #1D5FAF;
+    color : #FFFFFF;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 25px;
+    font-size: 24px;
+}
+.login-button img {
+    width: 27px;
+    height: 27px;
+    object-fit: contain;
+}
+
+/* Hovering funktion */
+.login-button:hover {
+    background-color: #15447D;
+    
+}
 
 .statistics {
   display : flex;
