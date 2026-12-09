@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Times new roman' 'Arial', 'sans-serif';
+    font-family: 'Times new roman' , 'Arial', 'sans-serif';
 }
 
 body {
@@ -12,16 +12,18 @@ body {
 }
 
 /* Logotyp och webbplatsnamn */
-.Namn {
+.Namn a {
     display: flex;
     align-items: center;
     gap: 10px;
 }
+
 .Namn img {
     width: 60px;
     height: 60px;
     object-fit: contain;
 }
+
 
 /* Navigeringmeny */
 .navbar  {
