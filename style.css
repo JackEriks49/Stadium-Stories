@@ -61,25 +61,30 @@ body {
 }
 
 /* Logga in knapp */
-.login-button {
-    display: flex;
+.knapp {
+    display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap : 8px;
     background-color: #1D5FAF;
     color : #FFFFFF;
     text-decoration: none;
     padding: 8px 15px;
     border-radius: 25px;
-    font-size: 24px;
+    font-size: 34px;
+    font-weight: bold;
+
+
+    
 }
-.login-button img {
+.knapp img {
     width: 27px;
     height: 27px;
     object-fit: contain;
 }
 
 /* Hovering funktion */
-.login-button:hover {
+.knapp:hover {
     background-color: #15447D;
     
 }
@@ -98,7 +103,7 @@ body {
   padding: 15px;
   border-radius: 12px;
   width: 330px;
-  min-height: 110px;
+  min-height: 120px;
   text-align: center;
   
 }
@@ -114,7 +119,24 @@ body {
 
 .welcome {
     text-align: center;
-    
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #FFFFFF;
+    width: 100%;   
+}
+.welcome h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+.welcome p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+.welcome .login-button {
+    margin-top: 10px;
+
 }
 
 .profile-icon {
@@ -127,6 +149,7 @@ body {
     width: 100%;
     height : 350px;
     overflow: hidden;
+    position: relative;
 
 }
 .Arena img {
