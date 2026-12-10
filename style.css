@@ -199,6 +199,7 @@ body {
     font-size: 26px;
     color: #23364D;
     font-weight:bold;
+    font-style: normal;
 }
 
 .recent-header a {
@@ -216,3 +217,26 @@ border-radius: 40px;
 padding: 20px;
 
 }
+
+/* Lägg till nytt besök */
+.lagg-till {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;  
+}
+
+/* Rubrik */
+.lagg-till h2 {
+  color : #23364D;
+  font-size: 38px;
+  margin-bottom: 25px;   
+}
+
+/*Formulärgrupper*/
+.form-grupp {
+  display : flex;
+  flex-direction : column;
+  margin-bottom:18px;  
+}
+
+
