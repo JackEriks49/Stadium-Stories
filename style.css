@@ -26,7 +26,7 @@ body {
 
 
 /* Navigeringmeny */
-.navbar  {
+.navbar {
     
     background-color: #23364D;
     color: #FFFFFF;
@@ -44,7 +44,7 @@ body {
     font-size: 40px;
 }
 
-.navbar ul {
+.nav-items {
     gap: 30px;
     display: flex;
     align-items: center;
@@ -69,9 +69,9 @@ body {
     background-color: #1D5FAF;
     color : #FFFFFF;
     text-decoration: none;
-    padding: 8px 15px;
+    padding: 9px 15px;
     border-radius: 25px;
-    font-size: 34px;
+    font-size: 40px;
     font-weight: bold;
     
 }
@@ -93,19 +93,26 @@ body {
   justify-content: center;
   margin-top: 20px;
   position: absolute;
-  bottom: 5px;
+  bottom: -60px;
   left: 0;
   width: 100%;
+  bottom: -196px;
 
 }
 .stat-box {
-  background-color: #FFFFFF;
+  background-color: #F2F3F7;
   border: 2px solid #000000;
-  padding: 15px;
+  padding: 8px;
   border-radius: 12px;
-  width: 330px;
-  min-height: 60px;
+  width: 280px;
+  min-height:120px;
   text-align: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  
   
 }
 .stat-box h3 {
@@ -116,28 +123,40 @@ body {
 .stat-box p {
   font-size: 20px;
   color: #000000;
+  font-weight: bold;
+}
+.stat-box img {
+  height: 35px;
+  width: auto;
+  object-fit: contain;
+}
+.stat-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
 }
 
 .welcome {
     text-align: center;
     position: absolute;
-    top: 35%;
+    top: 60%;
     left: 50%;
     transform: translate(-50%, -50%);
     color: #FFFFFF;
     width: 100%;   
 }
 .welcome h2 {
-    font-size: 48px;
-    margin-bottom: 15px;
+    font-size: 54px;
+    margin-bottom: 10px;
 }
 .welcome p {
     font-size: 20px;
-    margin-bottom: 25px;
+    margin-bottom: 20px;
+    font-weight: bold;
 }
-.welcome .login-button {
+.welcome .knapp {
     margin-top: 10px;
-
 }
 
 .profile-icon {
@@ -148,13 +167,13 @@ body {
 
 .Arena {
     width: 100%;
-    height : 350px;
-    overflow: hidden;
+    height : 280px;
+    overflow: visible;
     position: relative;
 
 }
-.Arena img {
+.Arena > img {
     width: 100%;
-    height: 100%;
+    height: 150%;
     object-fit: cover;
 }
