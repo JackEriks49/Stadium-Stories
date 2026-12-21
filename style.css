@@ -300,5 +300,42 @@ padding: 20px;
     color: #FFFFFF;
 }
 
+/*Layout för formulär och bilduppladdning */
+
+.formular-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/*Bilduppladdning*/
+
+.bilduppladdning {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #F2F3F7;
+    border: 2px dashed #778899;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    cursor: pointer;
+    box-sizing: border-box;
+    text-align: center;
+
+}
+
+/* Text i bilduppladdningen */
+
+.bilduppladdning input {
+    display: none;
+
+}
+
 
 

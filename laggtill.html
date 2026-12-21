@@ -40,66 +40,86 @@
     
     <div class="besoks-formular">
 
-        <!--Arenans namn-->
-        <div class="form-grupp">
-          <label for="arena">Arenans namn *</label>
-          <input type="text" id="arena" placeholder="T.ex Emirates Stadium">
-        </div>
+        <!-- Layout som delar upp formuläret i två kolumner -->
+
+        <div class ="formular-layout">
+
+            <!-- Vänster sida av formulär -->
+            
+            <div class ="formular-falt">
+
+                <!--Arenans namn-->
+                <div class="form-grupp">
+                    <label for="arena">Arenans namn *</label>
+                    <input type="text" id="arena" placeholder ="T.ex Emirates Stadium">
+                </div>
+
+                <!--Stad-->
+
+                 <div class="form-grupp">
+                    <label for="stad">Stad *</label>
+                    <input type="text" id="stad" placeholder ="T.ex London">
+                </div>
+
+                <!--Land-->
+
+                 <div class="form-grupp">
+                    <label for="land">Land *</label>
+                    <input type="text" id="land" placeholder ="T.ex Sverige">
+                </div>
+
+                <!-- Besöksdatum -->
+                    <div class="form-grupp">
+                        <label for="datum">Besöksdatum *</label>
+                        <input type="date" id="datum">
+                    </div>
+
+                     <!-- Match -->
+                    <div class="form-grupp">
+                        <label for="match">Match *</label>
+                        <input type="text" id="match" placeholder="T.ex Barcelona - Real Madrid">
+                    </div>
+
+                    <!-- Betyg -->
+                    <div class="form-grupp">
+                        <label for="betyg">Betyg *</label>
+                        <select id="betyg">
+                            <option value="">Välj betyg</option>
+                            <option value="1">1 stjärna</option>
+                            <option value="2">2 stjärnor</option>
+                            <option value="3">3 stjärnor</option>
+                            <option value="4">4 stjärnor</option>
+                            <option value="5">5 stjärnor</option>
+                        </select>
+                    </div>
 
 
-        <!--Stad-->
-        <div class="form-grupp">
-          <label for="stad">Stad *</label>
-          <input type="text" id="stad" placeholder="T.ex London">
-        </div>
+                     <!-- Kommentar -->
+                    <div class="form-grupp">
+                        <label for="kommentar">Kommentar</label>
+                        <textarea id="kommentar" placeholder="Skriv dina tankar om ditt besök..."></textarea>
+                    </div>
+       
+            </div>
+
+<!--Höger sida bilduppladdning-->
+<label for ="bild" class="bilduppladdning">
+        <span>Klicka för att ladda upp bild</span>
+        <input type="file" id="bild" accept ="image/*">
+</label>
 
 
-        <!--Land-->
-        <div class="form-grupp">
-          <label for="land">Land *</label>
-          <input type="text" id="land" placeholder="T.ex Sverige">
-        </div>
+</div>
 
+<!--Knappar under båda kolumnerna-->
+<div class ="form-knappar">
+<button type="button" class="avbryt-knapp"> Avbryt</button>
+<button type="submit" class="knapp"> Spara besök</button>
+</div>
 
-          <!--Besöksdatum-->
-        <div class="form-grupp">
-          <label for="datum">Besöksdatum *</label>
-          <input type="date" id="datum">
-        </div>
-
-          <!--Match-->  
-        <div class="form-grupp">
-         <label for="match">Match *</label>
-         <input type="text" id="match" placeholder="T.ex Barcelona - Real Madrid">
-        </div>
-
-         
-        <!--Betyg-->
-        <div class="form-grupp">
-         <label for="betyg">Betyg *</label>
-            <select id="betyg">
-               <option value="">Välj betyg</option>
-               <option value="1">1 stjärna</option>
-               <option value="2">2 stjärnor</option>
-               <option value="3">3 stjärnor</option>
-               <option value="4">4 stjärnor</option>
-               <option value="5">5 stjärnor</option> 
-            </select> 
-        </div>
-
-        <!--Kommentar-->
-        <div class="form-grupp">
-            <label for="kommentar">Kommentar</label>
-            <textarea id="kommentar" placeholder="Skriv dina tankar om ditt besök..."></textarea>
-        </div>
-
-        <!--Knappar-->
-        <div class="form-knappar">
-            <button type="button" class=avbryt-knapp">Avbryt</button>
-            <button type="submit" class="knapp">Spara besök</button>
-        </div>
-
+        
     </div>
+
 </main>
 
 </body>
